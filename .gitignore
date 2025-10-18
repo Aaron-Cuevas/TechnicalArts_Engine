@@ -1,0 +1,11 @@
+/build/
+/out/
+/dist/
+/site/
+CMakeFiles/
+/CMakeCache.txt
+.vscode/
+.idea/
+*.rdc
+*.spv
+.DS_Store
